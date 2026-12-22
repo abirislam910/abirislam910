@@ -19,7 +19,7 @@ Backend-focused software engineer. At work I build real-time data acquisition an
 
 | Project | Repo | Deployment | What it does | Built with |
 | :-- | :-- | :-- | :-- | :-- |
-| **DataBull** | [Repo](https://github.com/abirislam910/databull) | Coming Soon | Time-series sensor telemetry API: bulk ingest into TimescaleDB, avg/min/max/p95 rollups, multi-tenant JWT auth, a Claude agent with a replayable 30-case eval suite, and the same tools exposed as an MCP server | FastAPI · PostgreSQL · TimescaleDB · React · Docker |
+| **DataBull** | [Repo](https://github.com/abirislam910/databull) | [Live](https://databull-five.vercel.app) | Time-series sensor telemetry API: bulk ingest into TimescaleDB, avg/min/max/p95 rollups, multi-tenant JWT auth, a Claude agent with a replayable 30-case eval suite, and the same tools exposed as an MCP server | FastAPI · PostgreSQL · TimescaleDB · React · Docker |
 | **Kree** | [Repo](https://github.com/abirislam910/Kree)| [Live](https://kree-app.vercel.app) | Turns a location into a lo-fi study scene: an AI-generated background plus an instrumental track from ElevenLabs Music, saved per user | Express · React · Supabase · ElevenLabs API · Docker |
 
 <br />
